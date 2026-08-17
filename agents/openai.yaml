@@ -1,0 +1,4 @@
+interface:
+  display_name: "物件观察绘画"
+  short_description: "非透视纸面造型、手工色场与多种纸本系统"
+  default_prompt: "Use $transform-object-study to present the photographed subject as one intact non-perspectival form directly on the paper. Preserve topology, neutralize convergence, recession, foreshortening, deep occlusion, modeling and shadows, and allow quietly incompatible local viewpoints without unfolding or detaching faces. Approve the structure first, freeze it, derive the sheet from its silhouette, then apply one declared handmade color-paper system."
